@@ -4,7 +4,7 @@ app: vault
 title: Vault privacy policy
 description: How the Vault password manager by Reizon Games handles your information. Your vault is encrypted on your phone and we cannot read it.
 permalink: /vault/privacy/
-updated: 2026-11-15
+updated: 2026-12-02
 glance:
   - label: Data we collect
     value: None
@@ -34,7 +34,7 @@ Nothing. We don't run a server, and the app sends us no data of any kind.
 ## Your vault, on your phone
 
 What you save in Vault stays on your phone, encrypted. This includes logins, passkeys, ID documents, bank and
-insurance details, payment cards, Wi-Fi networks, passphrases, addresses and notes.
+insurance details, payment cards, Wi-Fi networks, passphrases, addresses, notes and pictures (photos and scans).
 
 - Each item is encrypted separately with a random vault key (XChaCha20-Poly1305).
 - The vault key is itself locked by your **master password** (stretched with Argon2id), by your **recovery key**,
@@ -49,9 +49,9 @@ open it.
 
 You can choose to back up your vault to your own Google Drive. If you turn this on:
 
-- **What is uploaded:** one file, `vault-backup.json`, holding your vault exactly as it is stored on your phone. It
-  stays encrypted. It can't be read without your master password or recovery key, by Google or anyone else.
-  Fingerprint unlock is not part of it.
+- **What is uploaded:** one file, `vault-backup.json`, holding your vault exactly as it is stored on your phone, and
+  one file for each picture you saved. All of it stays encrypted. It can't be read without your master password or
+  recovery key, by Google or anyone else. Fingerprint unlock is not part of it.
 - **Where it goes:** a hidden app-data folder in your Google Drive. It doesn't appear in your Drive files, and other
   apps can't see it.
 - **What Vault can access:** Vault asks Google only for permission to manage its own app-data folder
@@ -75,10 +75,20 @@ If you turn Vault on as your autofill service or passkey provider in Android set
 - When you sign in to an app or a website in Chrome, Android shows Vault the sign-in form so it can find the
   username and password fields. Vault uses this only to offer matching logins and to offer to save new ones. It
   doesn't keep or send what's on the screen.
-- When you use a login in an app, Vault remembers that app's package name inside your encrypted vault, so it can
-  suggest the same login next time.
+- When you use a login in an app, Vault remembers that app's package name and signing certificate inside your
+  encrypted vault, so it can suggest the same login next time, and only to that app.
 - Passkeys are created and used on your phone and stored encrypted in your vault. The website or app you sign in to
   gets only what the passkey standard (WebAuthn) sends it.
+
+## Pictures and importing logins
+
+- **Camera and pictures:** Vault has its own camera for capturing cards, documents and photos, and can also take a
+  picture you choose from your phone. It asks for camera permission only when you open the camera. Pictures are
+  encrypted before they are saved and are never written to your phone's gallery. A picture is saved outside Vault
+  only when you choose to download it, and that copy is not encrypted.
+- **Importing from Chrome:** you can import logins from the CSV file that Chrome exports. Vault reads the file you
+  pick, adds the logins to your encrypted vault and does not copy or keep the file. Delete the file yourself when
+  you are done, because it holds your passwords as plain text.
 
 ## Other apps on your phone
 
@@ -91,12 +101,13 @@ never sends that information anywhere.
 | Feature | Why | What stays where |
 | --- | --- | --- |
 | Fingerprint | Unlock the vault without typing the master password | Android checks your fingerprint. Vault never receives fingerprint data. |
-| Notifications | Remind you before an ID document or card expires | Reminders are planned and shown on your phone only. |
+| Notifications | Remind you before an ID document or card expires | Reminders are planned and shown on your phone only. To show them while the vault is locked, the phone keeps each reminder's document type, expiry date and an internal id outside the encryption. Names, numbers and other details stay encrypted. |
 | Run at start-up | Set the next reminder again after the phone restarts | Nothing is sent anywhere. |
-| Internet | Google Drive backup only | Only the encrypted backup file and the account email lookup described above. |
+| Internet | Google Drive backup only | Only the encrypted backup files and the account email lookup described above. |
+| Camera | Capture cards, documents and photos | Only while the camera is open. Pictures are encrypted; see above. |
 | Clipboard | One-tap copy of a password or other field | Copies are marked as sensitive so Android hides them from previews. |
 
-Vault doesn't use your location, camera, microphone, contacts or photos.
+Vault doesn't use your location, microphone or contacts, and it reads photos only when you choose one to add.
 
 ## Keeping and deleting your data
 

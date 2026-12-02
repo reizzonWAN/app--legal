@@ -4,7 +4,7 @@ app: vault
 title: Vault
 description: Vault is an Android password manager and personal-document wallet by Reizon Games. Everything is encrypted on your phone, with no server in between.
 permalink: /vault/
-updated: 2026-11-18
+updated: 2026-12-02
 glance:
   - label: Platform
     value: Android
