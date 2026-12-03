@@ -4,7 +4,7 @@ app: vault
 title: Vault
 description: Vault is an Android password manager and personal-document wallet by Reizon Games. Everything is encrypted on your phone, with no server in between.
 permalink: /vault/
-updated: 2026-12-02
+updated: 2026-12-03
 glance:
   - label: Platform
     value: Android
@@ -24,8 +24,10 @@ under the Online Build Studio name. It keeps your logins, IDs, cards and notes i
 
 ## What Vault does
 
-- **Stores what matters:** logins, passkeys, ID documents (passport, citizenship, PAN, voter ID), bank accounts,
-  insurance policies, payment cards, Wi-Fi networks (with a QR code to join), passphrases, addresses and secure notes.
+- **Stores what matters:** logins, passkeys, ID documents (national ID, passport, citizenship, PAN, voter ID), bank
+  accounts, insurance policies, payment cards, Wi-Fi networks (with a QR code to join), passphrases, addresses, secure
+  notes and pictures (photos and scans, taken with Vault's own camera or chosen from your phone).
+- **Brings your logins with you:** import passwords from the file Chrome or Google Password Manager exports.
 - **Fills for you:** an Android Autofill service for apps and Chrome, and passkey and password sign-in through
   Android's Credential Manager (Android 14 and later).
 - **Makes strong passwords:** a password and passphrase generator, plus a health check that flags weak or reused
