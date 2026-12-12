@@ -19,6 +19,12 @@ your own entertainment. You may not:
 - resell, rent or redistribute the app or its artwork, sounds or other content;
 - use the app in any way that breaks the law.
 
+## Online play
+
+Online mode puts you in a shared room with other players and computer-controlled creatures. Don't cheat, disrupt the
+service, or use modified apps to connect. We may remove players or limit access, and we may stop or interrupt online
+play at any time.
+
 ## No gambling or real money
 
 NomNom is a game for fun. It has no real-money play, purchases, betting or prizes.

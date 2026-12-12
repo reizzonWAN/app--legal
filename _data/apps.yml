@@ -37,7 +37,7 @@
 - id: nomnom
   name: NomNom
   publisher: Reizon Games
-  tagline: Eat to grow in an offline space arena
+  tagline: Eat to grow in a space arena, online or offline
   platforms: Android
   icon: /assets/icons/nomnom.png
   icon_bg: "#FFC53D"
