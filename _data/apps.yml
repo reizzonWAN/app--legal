@@ -33,3 +33,18 @@
       url: /vault/privacy/
     - title: Terms of use
       url: /vault/terms/
+
+- id: nomnom
+  name: NomNom
+  publisher: Reizon Games
+  tagline: Eat to grow in an offline space arena
+  platforms: Android
+  icon: /assets/icons/nomnom.png
+  icon_bg: "#FFC53D"
+  accent: "#B4206F"
+  accent_dark: "#FFA3CB"
+  docs:
+    - title: Privacy policy
+      url: /nomnom/privacy/
+    - title: Terms of use
+      url: /nomnom/terms/
