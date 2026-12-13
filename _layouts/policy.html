@@ -2,6 +2,7 @@
 layout: base
 ---
 {%- assign app = site.data.apps | where: "id", page.app | first -%}
+{%- assign v = site.time | date: '%s' -%}
 {%- comment -%}
   Contents list built from the rendered h2s (kramdown gives each one an id), so policies need no TOC markup.
 {%- endcomment -%}
@@ -14,54 +15,58 @@ layout: base
   {%- endfor -%}
 {%- endcapture -%}
 
-<article class="doc">
-  <header class="doc-head">
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="{{ '/' | relative_url }}">Legal</a><span aria-hidden="true">/</span><span>{{ app.name }}</span>
-    </nav>
-
-    <div class="doc-title">
-      <img class="app-icon" src="{{ app.icon | relative_url }}?v={{ site.time | date: '%s' }}" alt="" width="56" height="56" style="background: {{ app.icon_bg }}">
-      <div>
-        <h1>{{ page.title }}</h1>
-        <p class="meta">
-          {{ app.publisher }} · Last updated
-          <time datetime="{{ page.updated | date: '%Y-%m-%d' }}">{{ page.updated | date: '%-d %B %Y' }}</time>
-        </p>
+<header class="doc-hero">
+  <div class="wrap doc-hero-grid">
+    <div class="doc-id">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">All apps</a><span aria-hidden="true">/</span><span>{{ app.name }}</span>
+      </nav>
+      <div class="doc-app">
+        <img class="app-icon" src="{{ app.icon | relative_url }}?v={{ v }}" alt="" width="64" height="64" style="background: {{ app.icon_bg }}">
+        <span>{{ app.name }} · {{ app.platforms }}</span>
       </div>
+      {%- assign heading = page.title | remove_first: app.name | strip | capitalize -%}
+      {%- if heading == "" -%}{%- assign doc = app.docs | where: "url", page.url | first -%}{%- assign heading = doc.title | default: page.title -%}{%- endif %}
+      <h1>{{ heading }}</h1>
+      <p class="meta">
+        Last updated <time datetime="{{ page.updated | date: '%Y-%m-%d' }}">{{ page.updated | date: '%-d %B %Y' }}</time>
+        · <a href="https://github.com/{{ site.github_repo }}/commits/main/{{ page.path }}">Change history</a>
+      </p>
+      {%- if app.docs.size > 1 %}
+      <nav class="doc-tabs" aria-label="{{ app.name }} documents">
+        {%- for d in app.docs %}
+        <a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}>{{ d.title }}</a>
+        {%- endfor %}
+      </nav>
+      {%- endif %}
     </div>
-
-    {%- if app.docs.size > 1 %}
-    <nav class="doc-tabs" aria-label="{{ app.name }} documents">
-      {%- for d in app.docs %}
-      <a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}>{{ d.title }}</a>
-      {%- endfor %}
-    </nav>
-    {%- endif %}
 
     {%- if page.glance %}
-    <dl class="glance">
-      {%- for g in page.glance %}
-      <div><dt>{{ g.label }}</dt><dd>{{ g.value }}</dd></div>
-      {%- endfor %}
-    </dl>
-    {%- endif %}
-  </header>
-
-  <div class="doc-body">
-    {%- if toc_items != "" %}
-    <nav class="toc" aria-label="On this page">
-      <p class="toc-label">On this page</p>
-      <ol>{{ toc_items }}</ol>
-    </nav>
-    <details class="toc-mobile">
-      <summary>On this page</summary>
-      <ol>{{ toc_items }}</ol>
-    </details>
-    {%- endif %}
-
-    <div class="prose">
-      {{ content }}
+    <div class="glance-card">
+      <h2>At a glance</h2>
+      <dl class="glance">
+        {%- for g in page.glance %}
+        <div><dt>{{ g.label }}</dt><dd>{{ g.value }}</dd></div>
+        {%- endfor %}
+      </dl>
     </div>
+    {%- endif %}
   </div>
-</article>
+</header>
+
+<div class="wrap doc-body">
+  {%- if toc_items != "" %}
+  <nav class="toc" aria-label="On this page">
+    <p class="toc-label">On this page</p>
+    <ol>{{ toc_items }}</ol>
+  </nav>
+  <details class="toc-mobile">
+    <summary>On this page</summary>
+    <ol>{{ toc_items }}</ol>
+  </details>
+  {%- endif %}
+
+  <article class="prose">
+    {{ content }}
+  </article>
+</div>

@@ -1,6 +1,6 @@
 # app--legal
 
-Privacy policies and terms of use for apps by Reizon Games, published with GitHub Pages so the Google Play Console and
+Privacy policies and terms of use for apps by Reizon Online Build Studio, published with GitHub Pages so the Google Play Console and
 App Store Connect can link to them.
 
 **Site:** <https://reizzonwan.github.io/app--legal/>
@@ -10,6 +10,7 @@ App Store Connect can link to them.
 | Ludo | <https://reizzonwan.github.io/app--legal/ludo/privacy/> | <https://reizzonwan.github.io/app--legal/ludo/terms/> |
 | Vault | <https://reizzonwan.github.io/app--legal/vault/privacy/> | <https://reizzonwan.github.io/app--legal/vault/terms/> |
 | NomNom | <https://reizzonwan.github.io/app--legal/nomnom/privacy/> | <https://reizzonwan.github.io/app--legal/nomnom/terms/> |
+| Attendance | <https://reizzonwan.github.io/app--legal/attendance/privacy/> | <https://reizzonwan.github.io/app--legal/attendance/terms/> |
 
 These URLs are what the stores and the apps link to. **Never rename or move a published page**, or every store
 listing and app build pointing at it breaks.

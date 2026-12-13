@@ -2,12 +2,12 @@
 layout: policy
 app: vault
 title: Vault terms of use
-description: The terms for using the Vault password manager by Reizon Games.
+description: The terms for using the Vault password manager by Reizon Online Build Studio.
 permalink: /vault/terms/
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
-These terms apply when you download or use Vault ("the app"), made by Reizon Games ("we", "us"). By using the app you
+These terms apply when you download or use Vault ("the app"), made by Reizon Online Build Studio ("we", "us"). By using the app you
 agree to them. If you don't agree, please don't use the app.
 
 ## Using the app
@@ -60,7 +60,7 @@ promise that it will be free of errors or always available. Keep your own copies
 
 ## Limit of liability
 
-As far as the law allows, Reizon Games is not liable for any indirect, incidental or consequential loss arising from
+As far as the law allows, Reizon Online Build Studio is not liable for any indirect, incidental or consequential loss arising from
 your use of the app, including lost data or lost access to accounts. Nothing in these terms limits rights you have
 under consumer law that cannot be excluded.
 

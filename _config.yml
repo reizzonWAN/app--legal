@@ -1,7 +1,7 @@
 # Built by GitHub Pages' own Jekyll from the main branch. No Gemfile and no Actions workflow on purpose.
-title: Reizon Games legal
-description: Privacy policies and terms of use for apps by Reizon Games.
-publisher: Reizon Games
+title: Reizon Online Build Studio legal
+description: Privacy policies and terms of use for apps by Reizon Online Build Studio.
+publisher: Reizon Online Build Studio
 
 # Public support address shown on every page. While it is empty, pages point to GitHub issues instead.
 # Google Play and the App Store expect a way to contact the developer, so fill this in before publishing an app.
@@ -27,3 +27,4 @@ exclude:
   - Gemfile.lock
   - vendor
   - scripts
+  - deploy

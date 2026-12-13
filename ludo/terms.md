@@ -2,12 +2,12 @@
 layout: policy
 app: ludo
 title: Ludo terms of use
-description: The terms for using the Ludo app by Reizon Games.
+description: The terms for using the Ludo app by Reizon Online Build Studio.
 permalink: /ludo/terms/
-updated: 2026-11-15
+updated: 2026-12-13
 ---
 
-These terms apply when you download or use Ludo ("the app"), made by Reizon Games ("we", "us"). By using the app you
+These terms apply when you download or use Ludo ("the app"), made by Reizon Online Build Studio ("we", "us"). By using the app you
 agree to them. If you don't agree, please don't use the app.
 
 ## Using the app
@@ -30,7 +30,7 @@ If these terms conflict with the store's terms, the store's terms win for anythi
 
 ## Ownership
 
-The app and everything in it, including its design, artwork, sounds and code, belong to Reizon Games or its
+The app and everything in it, including its design, artwork, sounds and code, belong to Reizon Online Build Studio or its
 licensors. The open-source parts are used under their own licences, listed in the app under
 **Settings → Open-source licences**.
 
@@ -45,7 +45,7 @@ promise that it will be free of errors or always available.
 
 ## Limit of liability
 
-As far as the law allows, Reizon Games is not liable for any indirect, incidental or consequential loss arising from
+As far as the law allows, Reizon Online Build Studio is not liable for any indirect, incidental or consequential loss arising from
 your use of the app. Nothing in these terms limits rights you have under consumer law that cannot be excluded.
 
 ## Changes to these terms
