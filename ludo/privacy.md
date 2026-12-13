@@ -2,9 +2,9 @@
 layout: policy
 app: ludo
 title: Ludo privacy policy
-description: How the Ludo app by Reizon Games handles your information. It collects no personal data.
+description: How the Ludo app by Reizon Online Build Studio handles your information. It collects no personal data.
 permalink: /ludo/privacy/
-updated: 2026-11-15
+updated: 2026-12-13
 glance:
   - label: Data collected
     value: None
@@ -16,7 +16,7 @@ glance:
     value: None
 ---
 
-Ludo ("the app") is a game developed by Reizon Games ("we", "us"). This policy explains how the app handles your
+Ludo ("the app") is a game developed by Reizon Online Build Studio ("we", "us"). This policy explains how the app handles your
 information on Android and iOS.
 
 > **In short:** the app collects no personal data. Your games, settings and statistics stay on your device.

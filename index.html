@@ -1,27 +1,52 @@
 ---
 layout: base
 title: Privacy and terms
-description: Privacy policies and terms of use for every app by Reizon Games.
+description: Privacy policies and terms of use for every app by Reizon Online Build Studio.
 ---
-<h1 class="hub-title">Privacy and terms</h1>
-<p class="hub-lead">Privacy policies and terms of use for each app by {{ site.publisher }}. Pick an app to read its documents.</p>
-
-<ul class="apps">
-  {%- for app in site.data.apps %}
-  <li class="app-card" style="--accent: {{ app.accent }}; --accent-dark: {{ app.accent_dark }}">
-    <div class="app-card-head">
-      <img class="app-icon" src="{{ app.icon | relative_url }}?v={{ site.time | date: '%s' }}" alt="" width="48" height="48" style="background: {{ app.icon_bg }}">
-      <div>
-        <h2>{{ app.name }}</h2>
-        <p class="sub">{{ app.publisher }} · {{ app.platforms }}</p>
+{%- assign v = site.time | date: '%s' -%}
+{%- assign dated = site.pages | where_exp: "p", "p.updated" | sort: "updated" | reverse -%}
+{%- assign latest = dated | first -%}
+{%- assign art_app = site.data.apps | first -%}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Your data, explained app by app.</h1>
+      <p class="lead">Every policy opens with a one-minute summary, then the full text. Pick an app below to read its privacy policy and terms of use.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="sheet sheet-back"></div>
+      <div class="sheet sheet-front">
+        <div class="sheet-head"><img src="{{ art_app.icon | relative_url }}?v={{ v }}" alt="" width="32" height="32"><span>Privacy policy</span></div>
+        <div class="sheet-short">In short</div>
+        <i class="w92"></i><i class="w80"></i><i class="w86"></i>
+        <div class="sheet-facts"><span>Summary first</span><span>Full text below</span></div>
       </div>
     </div>
-    <p class="tagline">{{ app.tagline }}</p>
-    <nav class="chips" aria-label="{{ app.name }} documents">
-      {%- for d in app.docs %}
-      <a href="{{ d.url | relative_url }}">{{ d.title }}</a>
+  </div>
+</section>
+
+<section id="apps" class="apps">
+  <div class="wrap">
+    <div class="apps-head">
+      <h2>Apps</h2>
+      <span class="muted">{{ site.data.apps.size }} apps{% if latest %} · latest change {{ latest.updated | date: '%-d %B %Y' }}{% endif %}</span>
+    </div>
+    <ul class="app-list">
+      {%- for app in site.data.apps %}
+      <li class="app-row" style="--accent: {{ app.accent }}; --accent-dark: {{ app.accent_dark }}">
+        <img class="app-icon" src="{{ app.icon | relative_url }}?v={{ v }}" alt="" width="64" height="64" style="background: {{ app.icon_bg }}">
+        <div class="app-name">
+          <h3>{{ app.name }}</h3>
+          <span class="muted">{{ app.platforms }}</span>
+        </div>
+        <p class="app-tag">{{ app.tagline }}</p>
+        <nav class="app-acts" aria-label="{{ app.name }} documents">
+          {%- for d in app.docs %}
+          <a class="btn {% if d.title contains 'Privacy' %}btn-accent{% else %}btn-line{% endif %}" href="{{ d.url | relative_url }}">{{ d.title }}</a>
+          {%- endfor %}
+        </nav>
+      </li>
       {%- endfor %}
-    </nav>
-  </li>
-  {%- endfor %}
-</ul>
+    </ul>
+  </div>
+</section>

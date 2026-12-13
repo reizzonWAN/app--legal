@@ -2,9 +2,9 @@
 layout: policy
 app: vault
 title: Vault privacy policy
-description: How the Vault password manager by Reizon Games handles your information. Your vault is encrypted on your phone and we cannot read it.
+description: How the Vault password manager by Reizon Online Build Studio handles your information. Your vault is encrypted on your phone and we cannot read it.
 permalink: /vault/privacy/
-updated: 2026-12-02
+updated: 2026-12-13
 glance:
   - label: Data we collect
     value: None
@@ -16,7 +16,7 @@ glance:
     value: None
 ---
 
-Vault ("the app") is a password manager and personal-document wallet for Android, developed by Reizon Games ("we",
+Vault ("the app") is a password manager and personal-document wallet for Android, developed by Reizon Online Build Studio ("we",
 "us"). This policy explains what happens to the information you keep in it.
 
 > **In short:** everything you put in Vault is encrypted on your phone. We run no server, collect nothing and cannot

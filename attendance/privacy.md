@@ -2,7 +2,7 @@
 layout: policy
 app: attendance
 title: Attendance privacy policy
-description: How the Attendance app and website by Reizon Games handle the information of organizations and their people.
+description: How the Attendance app and website by Reizon Online Build Studio handle the information of organizations and their people.
 permalink: /attendance/privacy/
 updated: 2026-12-13
 glance:
@@ -16,7 +16,7 @@ glance:
     value: None
 ---
 
-Attendance ("the service") is made by Reizon Games ("we", "us"). It is the website at attendance.onlinebuildstudio.com
+Attendance ("the service") is made by Reizon Online Build Studio ("we", "us"). It is the website at attendance.onlinebuildstudio.com
 and the Attendance app for Android and iOS. Schools, offices and companies ("your organization") use it to record
 check-ins, leave and timesheets for their own people. This policy explains what the service handles and why.
 

@@ -2,12 +2,12 @@
 layout: policy
 app: attendance
 title: Attendance terms of use
-description: The terms for using the Attendance app and website by Reizon Games.
+description: The terms for using the Attendance app and website by Reizon Online Build Studio.
 permalink: /attendance/terms/
 updated: 2026-12-13
 ---
 
-These terms apply when you use Attendance ("the service"), made by Reizon Games ("we", "us"). The service is the
+These terms apply when you use Attendance ("the service"), made by Reizon Online Build Studio ("we", "us"). The service is the
 website at attendance.onlinebuildstudio.com and the Attendance app for Android and iOS. By using it you agree to these
 terms. If you don't agree, please don't use the service.
 
@@ -73,7 +73,7 @@ organization's responsibility; check the figures before relying on them.
 
 ## Limit of liability
 
-As far as the law allows, Reizon Games is not liable for any indirect, incidental or consequential loss arising from
+As far as the law allows, Reizon Online Build Studio is not liable for any indirect, incidental or consequential loss arising from
 use of the service, including lost data, lost pay or lost profit. Nothing in these terms limits rights you have under
 consumer law that cannot be excluded.
 

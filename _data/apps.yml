@@ -4,7 +4,7 @@
 
 - id: ludo
   name: Ludo
-  publisher: Reizon Games
+  publisher: Reizon Online Build Studio
   tagline: Classic Ludo for 2 to 4 players, offline
   platforms: Android and iOS
   icon: /assets/icons/ludo.png
@@ -19,7 +19,7 @@
 
 - id: vault
   name: Vault
-  publisher: Reizon Games
+  publisher: Reizon Online Build Studio
   tagline: Encrypted password manager and document wallet
   platforms: Android
   icon: /assets/icons/vault.svg
@@ -36,7 +36,7 @@
 
 - id: nomnom
   name: NomNom
-  publisher: Reizon Games
+  publisher: Reizon Online Build Studio
   tagline: Eat to grow in a space arena, online or offline
   platforms: Android
   icon: /assets/icons/nomnom.png
@@ -51,7 +51,7 @@
 
 - id: attendance
   name: Attendance
-  publisher: Reizon Games
+  publisher: Reizon Online Build Studio
   tagline: Check-ins, leave and timesheets for schools, offices and companies
   platforms: Web, Android and iOS
   icon: /assets/icons/attendance.svg

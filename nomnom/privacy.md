@@ -2,9 +2,9 @@
 layout: policy
 app: nomnom
 title: NomNom privacy policy
-description: How the NomNom game by Reizon Games handles your information, offline and online.
+description: How the NomNom game by Reizon Online Build Studio handles your information, offline and online.
 permalink: /nomnom/privacy/
-updated: 2026-12-12
+updated: 2026-12-13
 glance:
   - label: Data collected
     value: Random app ID, online play only
@@ -16,7 +16,7 @@ glance:
     value: None
 ---
 
-NomNom ("the app") is a game developed by Reizon Games ("we", "us"). This policy explains how the app handles your
+NomNom ("the app") is a game developed by Reizon Online Build Studio ("we", "us"). This policy explains how the app handles your
 information on Android.
 
 > **In short:** Practice mode is fully offline and sends nothing. Online mode sends our game server a random app ID

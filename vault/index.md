@@ -2,9 +2,9 @@
 layout: policy
 app: vault
 title: Vault
-description: Vault is an Android password manager and personal-document wallet by Reizon Games. Everything is encrypted on your phone, with no server in between.
+description: Vault is an Android password manager and personal-document wallet by Reizon Online Build Studio. Everything is encrypted on your phone, with no server in between.
 permalink: /vault/
-updated: 2026-12-03
+updated: 2026-12-13
 glance:
   - label: Platform
     value: Android
@@ -16,8 +16,8 @@ glance:
     value: None
 ---
 
-**Vault** is a password manager and personal-document wallet for Android, developed by Reizon Games and published
-under the Online Build Studio name. It keeps your logins, IDs, cards and notes in one place that only you can open.
+**Vault** is a password manager and personal-document wallet for Android, developed and published by
+Reizon Online Build Studio. It keeps your logins, IDs, cards and notes in one place that only you can open.
 
 > **In short:** everything you put in Vault is encrypted on your phone. There is no Vault account and no Vault server,
 > so we never see your data and cannot read your vault.

@@ -1,6 +1,6 @@
 # app--legal
 
-Privacy policies and terms of use for apps by Reizon Games, published with GitHub Pages so the Google Play Console and
+Privacy policies and terms of use for apps by Reizon Online Build Studio, published with GitHub Pages so the Google Play Console and
 App Store Connect can link to them.
 
 **Site:** <https://reizzonwan.github.io/app--legal/>
