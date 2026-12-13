@@ -48,3 +48,18 @@
       url: /nomnom/privacy/
     - title: Terms of use
       url: /nomnom/terms/
+
+- id: attendance
+  name: Attendance
+  publisher: Reizon Games
+  tagline: Check-ins, leave and timesheets for schools, offices and companies
+  platforms: Web, Android and iOS
+  icon: /assets/icons/attendance.svg
+  icon_bg: "#0F4A33"
+  accent: "#0F5132"
+  accent_dark: "#8FD3A8"
+  docs:
+    - title: Privacy policy
+      url: /attendance/privacy/
+    - title: Terms of use
+      url: /attendance/terms/
