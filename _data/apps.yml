@@ -63,3 +63,20 @@
       url: /attendance/privacy/
     - title: Terms of use
       url: /attendance/terms/
+
+- id: fundcircle
+  name: Fund Circle
+  publisher: Reizon Online Build Studio
+  tagline: Deposits, loans and member votes for savings groups
+  platforms: Web, Android and iOS
+  icon: /assets/icons/fundcircle.png
+  icon_bg: "#107060"
+  accent: "#0B6B5D"
+  accent_dark: "#8FD3C2"
+  docs:
+    - title: Privacy policy
+      url: /fundcircle/privacy/
+    - title: Terms of use
+      url: /fundcircle/terms/
+    - title: Delete your account
+      url: /fundcircle/delete-account/

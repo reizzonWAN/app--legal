@@ -11,6 +11,9 @@ App Store Connect can link to them.
 | Vault | <https://reizzonwan.github.io/app--legal/vault/privacy/> | <https://reizzonwan.github.io/app--legal/vault/terms/> |
 | NomNom | <https://reizzonwan.github.io/app--legal/nomnom/privacy/> | <https://reizzonwan.github.io/app--legal/nomnom/terms/> |
 | Attendance | <https://reizzonwan.github.io/app--legal/attendance/privacy/> | <https://reizzonwan.github.io/app--legal/attendance/terms/> |
+| Fund Circle | <https://reizzonwan.github.io/app--legal/fundcircle/privacy/> | <https://reizzonwan.github.io/app--legal/fundcircle/terms/> |
+
+Fund Circle's account-deletion page (Google Play's "Delete account URL"): <https://reizzonwan.github.io/app--legal/fundcircle/delete-account/>
 
 These URLs are what the stores and the apps link to. **Never rename or move a published page**, or every store
 listing and app build pointing at it breaks.
