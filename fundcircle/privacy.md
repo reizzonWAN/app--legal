@@ -4,7 +4,7 @@ app: fundcircle
 title: Fund Circle privacy policy
 description: How the Fund Circle app and website by Reizon Online Build Studio handle the information of savings funds and their members.
 permalink: /fundcircle/privacy/
-updated: 2026-12-14
+updated: 2026-12-15
 glance:
   - label: Data collected
     value: The records your fund keeps
@@ -12,8 +12,6 @@ glance:
     value: Never
   - label: Ads or tracking
     value: None
-  - label: Delete your account
-    value: In the app, on the website or by email
 ---
 
 Fund Circle ("the service") is made by Reizon Online Build Studio ("we", "us"). It is the website at fund.onlinebuildstudio.com
@@ -22,8 +20,7 @@ monthly deposits, penalties, loans and the decisions members vote on. This polic
 and why.
 
 > **In short:** We store the records your fund keeps in Fund Circle, and nothing else. The service moves no money: it
-> only records payments made outside it. No ads, analytics or tracking, and we never sell or share your data. You can
-> delete your account at any time.
+> only records payments made outside it. No ads, analytics or tracking, and we never sell or share your data.
 
 ## Who is responsible
 
@@ -98,24 +95,6 @@ All traffic is encrypted with HTTPS. Passwords are hashed, sign-in tokens are sh
 lock the account for a while. Receipt photos can only be opened by members of the fund they belong to. The database
 and receipts are backed up every night and before every update of the service.
 
-## Deleting your account
-
-You can delete your account yourself at any time:
-
-- **In the app:** Account, then Delete account.
-- **On the website:** open the account menu at the top right, then Delete account.
-- **By email**, if you can no longer sign in: see [how to delete your account]({{ '/fundcircle/delete-account/' | relative_url }}).
-
-Deleting your account removes, straight away, your sign-in (login name, password and email address), every session on
-every device, and the contact details in your member record: phone numbers, postal address and emergency contact.
-
-Your fund keeps your name and your money records: deposits, receipts, penalties, loans, repayments and votes, and the
-activity log entries about them. They are the fund's financial records, other members' balances depend on them, and
-anything you still owe the fund, or it owes you, is settled between you and your fund. If you want those records
-removed too, ask your fund's admin, or email us and we will pass on your request.
-
-Deleted data is removed from backups as they are replaced, within 14 days.
-
 ## How long data is kept
 
 Records are kept for as long as your fund uses the service, so it can keep complete accounts. When a member leaves,
@@ -128,9 +107,8 @@ from backups as they are replaced.
 ## Your rights
 
 Depending on where you live, you may have the right to see, correct, export or delete your personal information, or to
-object to how it's used. You can delete your account yourself, as described above. For anything else, ask your fund's
-admin first; we will help your fund answer your request. If you can't reach your fund, email us and we will pass on or
-answer your request.
+object to how it's used. To use them, ask your fund's admin first; we will help your fund answer your request. If you
+can't reach your fund, email us and we will pass on or answer your request.
 
 ## Permissions
 
